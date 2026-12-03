@@ -15,7 +15,12 @@ The two languages are set by `quickTranslateHotkey.from` (the language of text y
 - **A Google Cloud Translation API key.** The extension uses the official Google Cloud Translation API and does nothing until a key is set. See [Get a Google API key](#get-a-google-api-key).
 - **Internet access to `translation.googleapis.com`.** Firewalls or proxies sometimes block it.
 
-Everything you translate is sent to Google Cloud.
+## Privacy
+
+- The text you translate is sent to the Google Cloud Translation API, under your own Google Cloud project and its terms. That is the only connection the extension makes.
+- Text is sent only when you press `Alt+Q` (or run the command): the selection or the text you typed, nothing else from your files.
+- The extension has no telemetry and keeps no history. Your API key stays in VS Code's secure storage and is sent only to Google.
+- The extension uses the clipboard only while translating: to read a selection in a panel, to paste typed translations, and for the **Copy** button (see [Usage](#usage)). It doesn't read the clipboard at any other time.
 
 ## Get a Google API key
 
