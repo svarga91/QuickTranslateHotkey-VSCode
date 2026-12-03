@@ -1,5 +1,5 @@
-// The Google API key lives in VS Code's secure storage (Windows Credential Manager / macOS Keychain),
-// not in settings.json, so it can't be committed with a workspace's .vscode/settings.json or synced
+// The Google API key lives in VS Code's secret storage (encrypted by the operating system), not in
+// settings.json, so it can't be committed with a workspace's .vscode/settings.json or synced
 // by Settings Sync. Set it with the "Quick Translate Hotkey: Set Google API Key" command.
 const vscode = require('vscode');
 const { NeedsSetupError } = require('./ui');

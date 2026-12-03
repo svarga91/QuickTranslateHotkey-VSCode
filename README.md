@@ -33,7 +33,7 @@ The two languages are set by `quickTranslateHotkey.from` (the language of text y
 
 Optional: under **Billing → Budgets & alerts**, create a small budget (for example €1) to get an email if usage ever gets close to costing money. A budget only sends alerts; it doesn't stop usage.
 
-The key is kept in VS Code's secure storage (Windows Credential Manager, macOS Keychain), not in `settings.json`. It isn't synced by Settings Sync and can't end up in a project's `.vscode/settings.json`, so set it on each computer. To change or remove it, run the same command again; leave the box empty to remove the key.
+The key is kept in VS Code's secret storage, encrypted by your operating system, not in `settings.json`. It isn't synced by Settings Sync and can't end up in a project's `.vscode/settings.json`, so set it on each computer. To change or remove it, run the same command again; leave the box empty to remove the key.
 
 ## Usage
 
