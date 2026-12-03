@@ -59,14 +59,12 @@ Open Settings (`Ctrl+,`) and search for "Quick Translate Hotkey". The API key is
 
 ## Install
 
-The extension is distributed as a `.vsix` file.
+1. In VS Code, open **Extensions** (`Ctrl+Shift+X`), search for **Quick Translate Hotkey** and click **Install**. Or run `code --install-extension svarga91.quick-translate-hotkey`.
+2. Add your API key with **Quick Translate Hotkey: Set Google API Key** (see [Get a Google API key](#get-a-google-api-key)).
 
-1. Get the `.vsix` file, named like `quick-translate-hotkey-<version>.vsix`.
-2. In VS Code, open **Extensions** (`Ctrl+Shift+X`) → **⋯** menu → **Install from VSIX…** and choose the file. Or run `code --install-extension quick-translate-hotkey-<version>.vsix`.
-3. Fully close and reopen VS Code.
-4. Add your API key with **Quick Translate Hotkey: Set Google API Key** (see [Get a Google API key](#get-a-google-api-key)).
+Updates install automatically. Settings Sync installs the extension on your other computers, but not the API key; set it on each computer.
 
-To update, install the newer `.vsix` the same way. Settings Sync doesn't install `.vsix` extensions on your other computers, so install it on each computer separately.
+**From a `.vsix` file instead:** open **Extensions** → **⋯** menu → **Install from VSIX…** and choose the file (named like `quick-translate-hotkey-<version>.vsix`), or run `code --install-extension quick-translate-hotkey-<version>.vsix`. A `.vsix` install doesn't update automatically and isn't installed on your other computers by Settings Sync.
 
 ## Changing the shortcut
 
