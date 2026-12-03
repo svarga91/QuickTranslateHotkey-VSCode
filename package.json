@@ -1,0 +1,111 @@
+{
+  "name": "quick-translate-hotkey",
+  "displayName": "Quick Translate Hotkey",
+  "description": "One shortcut to translate: selected text into your language, or type in your language and get the translation.",
+  "version": "1.0.0",
+  "publisher": "svarga91",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/svarga91/QuickTranslateHotkey-VSCode.git"
+  },
+  "homepage": "https://github.com/svarga91/QuickTranslateHotkey-VSCode#readme",
+  "bugs": {
+    "url": "https://github.com/svarga91/QuickTranslateHotkey-VSCode/issues"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "translate",
+    "translation",
+    "translator",
+    "language",
+    "clipboard"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#F1F3F4",
+    "theme": "light"
+  },
+  "engines": {
+    "vscode": "^1.82.0"
+  },
+  "main": "./src/extension.js",
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "quickTranslateHotkey.show",
+        "title": "Quick Translate Hotkey: Translate Selection or Typed Text"
+      },
+      {
+        "command": "quickTranslateHotkey.setApiKey",
+        "title": "Quick Translate Hotkey: Set Google API Key"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "quickTranslateHotkey.show",
+        "key": "alt+q",
+        "mac": "alt+q",
+        "when": "editorTextFocus && editorHasSelection",
+        "args": {
+          "source": "editor"
+        }
+      },
+      {
+        "command": "quickTranslateHotkey.show",
+        "key": "alt+q",
+        "mac": "alt+q",
+        "when": "editorTextFocus && !editorHasSelection",
+        "args": {
+          "source": "input"
+        }
+      },
+      {
+        "command": "quickTranslateHotkey.show",
+        "key": "alt+q",
+        "mac": "alt+q",
+        "when": "!editorTextFocus",
+        "args": {
+          "source": "panel"
+        }
+      }
+    ],
+    "configuration": {
+      "title": "Quick Translate Hotkey",
+      "properties": {
+        "quickTranslateHotkey.provider": {
+          "type": "string",
+          "default": "google",
+          "enum": [
+            "google"
+          ],
+          "enumDescriptions": [
+            "Google Cloud Translation API (online). Requires your own API key: run \"Quick Translate Hotkey: Set Google API Key\"."
+          ],
+          "description": "Which service translates the text.",
+          "order": 0
+        },
+        "quickTranslateHotkey.from": {
+          "type": "string",
+          "default": "en",
+          "description": "Language of the text you select, as a code (e.g. en, de), or auto to detect it. Text you type is translated into this language, so typing needs a real code here."
+        },
+        "quickTranslateHotkey.to": {
+          "type": "string",
+          "default": "sk",
+          "description": "Your language, as a code (e.g. sk, cs). Selected text is translated into it, and the input box expects text in it."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "npx --yes @vscode/vsce package"
+  }
+}

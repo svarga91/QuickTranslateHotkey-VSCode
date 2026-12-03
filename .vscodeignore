@@ -1,0 +1,9 @@
+# Allow-list: everything is left out of the package except the files below.
+# A new file is never published by accident (notes, tests, keys, scratch files).
+**
+!src/**
+!images/icon.png
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
